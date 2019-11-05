@@ -1,9 +1,11 @@
+![](https://github.com/Lucisano/blazor-components/blob/master/BlazorComponentsImplementation/images/date-time-picker-full.PNG)
+
 # Features
 
 * Ability to manually enter date
 * Ability to select date from drop down
-* Ability to hook into DateChanged event/action
-* Ability to specify DateTimeFormat as parameter (default set as "dd/MM/yyyy")
+* Ability to hook into **DateChanged** event/action
+* Ability to specify **DateTimeFormat** as parameter (default set as `"dd/MM/yyyy"`)
 
 
 ## Example Implementation
